@@ -1,0 +1,13 @@
+plugins { id 'com.android.application' }
+
+android {
+    namespace 'id.biamarket.kasir'
+    compileSdk 35
+    defaultConfig {
+        applicationId 'id.biamarket.kasir'
+        minSdk 23
+        targetSdk 35
+        versionCode 2
+        versionName '1.1'
+    }
+}
